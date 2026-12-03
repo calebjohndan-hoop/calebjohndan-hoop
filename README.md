@@ -22,7 +22,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · C · HTML · Python</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Electronics and Communication Engineering Student · C · HTML · Python</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>11 repositories · 7 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>119 contributions · 21 active days</p></td>
 </tr>
