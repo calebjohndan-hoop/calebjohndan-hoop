@@ -1,83 +1,51 @@
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>PROJECT PORTFOLIO · calebjohndan-hoop</sub></p>
 <h1>calebjohndan-hoop</h1>
-<h2>AI and systems projects in Python and C</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<p><b>Digital logic, C, and applied AI. Small tools built properly, tested, and shipped with live demos.</b></p>
 
-<p><a href="https://github.com/calebjohndan-hoop">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/291513400?v=4" width="180" alt="calebjohndan-hoop GitHub avatar" />
-</td>
-</tr>
-</table>
+<img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
+
 </div>
 
-<h2>At a glance</h2>
+---
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Focus</h3><p>AI tools · Accessibility · Digital logic</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>12 repositories · 7 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>128 contributions · 21 active days</p></td>
-</tr>
-</table>
+## Featured projects
 
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=calebjohndan-hoop"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=calebjohndan-hoop&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291513400%3Fv%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=calebjohndan-hoop&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291513400%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="calebjohndan-hoop GitHub proof metrics" />
-</picture></a>
-</p>
+### ⚡ [GateSim](https://github.com/calebjohndan-hoop/gatesim): gate-level digital logic simulator
+`C` · `Kahn's topological sort` · `Makefile` · `shell test suite`
 
-<h2>Selected work</h2>
+Describe a circuit in a plain text netlist and GateSim validates it, orders the gates, and prints the full truth table.
+- Detects multiply driven wires, undriven wires, and combinational loops, and names the gates in the loop
+- Reusable `MODULE` / `INSTANCE` blocks: a 4-bit ripple carry adder is built from one full adder
+- Test suite checks the 4-bit adder against real arithmetic for **all 512 inputs**
+- `--stats` reports critical path depth (9 gates for the 4-bit adder)
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=calebjohndan-hoop&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291513400%3Fv%3D4&repos=calebjohndan-hoop%2FAudio-Accessibility-Communicator%2Ccalebjohndan-hoop%2Fgatesim%2Ccalebjohndan-hoop%2Fclinical-note-auditor%2Ccalebjohndan-hoop%2Fhackerrank-orchestrate-august26&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=calebjohndan-hoop&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291513400%3Fv%3D4&repos=calebjohndan-hoop%2FAudio-Accessibility-Communicator%2Ccalebjohndan-hoop%2Fgatesim%2Ccalebjohndan-hoop%2Fclinical-note-auditor%2Ccalebjohndan-hoop%2Fhackerrank-orchestrate-august26&v=recruiter-projects-1&mode=dark" width="100%" alt="calebjohndan-hoop selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/calebjohndan-hoop/Audio-Accessibility-Communicator">Audio-Accessibility-Communicator</a></h3>
-<p>AAC dashboard for people with temporary vocal loss. One tap phrases are spoken aloud, Gemini turns rough typed ideas into clean sentences, and a camera mode describes a scene so the user can point and speak.</p>
-<p><sub>Python · Streamlit · Gemini · gTTS · ⭐ 1</sub></p>
-<p><a href="https://audio-accessibility-communicator-aac.streamlit.app/">Live demo →</a> · <a href="https://github.com/calebjohndan-hoop/Audio-Accessibility-Communicator">Repository →</a></p>
-</td>
-</tr>
-</table>
+### 🩺 [Clinical Note Auditor](https://github.com/calebjohndan-hoop/clinical-note-auditor): the LLM reads, the rules decide
+`Python` · `FastAPI` · `Groq / Gemini` · `pytest` · **[Live demo](https://clinical-note-auditor.onrender.com)**
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/calebjohndan-hoop/clinical-note-auditor">clinical-note-auditor</a></h3><p>Turns messy clinical notes into SOAP notes with safety flags and a priority checklist. The LLM only reads, deterministic sourced rules decide. Medication recall rose from 61% to 100% on 10 unseen real notes.</p><p><sub>Python · FastAPI · ⭐ 1</sub></p><p><a href="https://clinical-note-auditor.onrender.com">Live demo →</a></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/calebjohndan-hoop/gatesim">gatesim</a></h3><p>A gate level digital logic simulator written in C (CS50x final project).</p><p><sub>C · ⭐ 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/calebjohndan-hoop/hackerrank-orchestrate-august26">hackerrank-orchestrate-august26</a></h3><p>Message notification router for the HackerRank Orchestrate 24 hour hackathon. Decides which WhatsApp messages notify, wait for a digest, or get muted, across text, images, and voice notes.</p><p><sub>Hackathon · ⭐ 0</sub></p></td>
-</tr>
-</table>
+Turns a messy clinical note into a SOAP note, safety flags, and a prioritised action checklist.
+- Hybrid regex + LLM extraction raised medication recall from **61% to 100%** on 10 held-out real notes
+- Every safety decision comes from deterministic rules over a sourced reference table; the LLM can add findings but never remove one
+- **97 offline tests**; LLM failures fail loudly, never with a silent "all clear"
 
-<h2>Technical toolkit</h2>
+### 🗣️ [Audio Accessibility Communicator](https://github.com/calebjohndan-hoop/Audio-Accessibility-Communicator): voice for people who temporarily lost theirs
+`Python` · `Streamlit` · `Gemini text + vision` · `gTTS` · **[Live demo](https://audio-accessibility-communicator-aac.streamlit.app/)**
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=calebjohndan-hoop&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291513400%3Fv%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=calebjohndan-hoop&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291513400%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="calebjohndan-hoop stack" />
-</picture>
-</p>
+One tap emergency and daily phrases spoken aloud instantly.
+- Gemini rewrites rough typed ideas into clear sentences, and a camera mode describes a scene so the user can point and speak
+- Cached text to speech, persistent session state, and a usage log with KPI charts
+- Works fully offline without an API key; AI features degrade gracefully
 
-<h2>Consistency signal</h2>
+---
 
-<p align="center">
+## Activity
+
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=calebjohndan-hoop&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291513400%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=calebjohndan-hoop&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291513400%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="calebjohndan-hoop heatmap" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=calebjohndan-hoop&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291513400%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="heatmap" />
 </picture>
-</p>
-
-<p align="center"><sub>calebjohndan-hoop · profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=calebjohndan-hoop">GitSkins</a></sub></p>
