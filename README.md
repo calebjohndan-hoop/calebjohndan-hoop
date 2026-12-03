@@ -6,7 +6,7 @@
 ## About me
 
 - 🎓 ECE student at Chennai Institute of Technology (2026 to 2030)
-- 🔬 Aiming for VLSI chip design, with an MS abroad as the long term goal
+- 🔬 Aiming for VLSI chip design
 - 💻 Currently learning C and building up Verilog and FPGA skills
 - 🤖 I also build with Python and the Gemini and OpenAI APIs
 - 🌍 Grew up in Abu Dhabi, now studying in Chennai
@@ -33,7 +33,7 @@
 
 - 🔧 FPGA warm-up projects in Verilog on a Tang Nano 9K
 - 📚 A from-scratch VLSI learning roadmap, with daily check-ins
-- 🧰 Hardware hackathons and builds
+- 🧰 Hackathons and builds
 
 ## GitHub stats
 
