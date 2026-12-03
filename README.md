@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Cal 👋</h1>
+<h1 align="center">Hi, I'm Caleb 👋</h1>
 <p align="center"><b>First-year Electronics and Communication Engineering student at Chennai Institute of Technology</b><br/>Learning my way into VLSI chip design, one project at a time.</p>
 
 ---
